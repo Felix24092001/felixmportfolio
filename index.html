@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta
+    charset="UTF-8">
+    <!-- displays site properly based on user's device -->
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <title> First Website</title>
+    <link
+        rel="icon"
+        type="image/png"
+        sizes="32x32"
+        href=".\images\icon.png">
+    <link
+        rel="stylesheet"
+        href="CSS/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <h4>Quick Links</h4>
+        <a href="#aboutme">About me</a>
+        <a href="#ExampleOne">First Example</a>
+        <a href="#ExampleTwo">Second Example</a>
+        <a href="#ExampleThree">Third Example</a>
+    </nav>
+
+    <section id="aboutme">
+        <div class="get-to-know">
+            <div class="picture-contact">
+                <div class="picture">
+                    <img src="images/portfolioSelfie.jpg" alt="The best picture I had" style="height: 300px; width:220px">
+                </div>
+                
+                <div class="contact-me">
+                    <p> Email: fnmcgowan@gmail.com</p>
+                </div>
+            </div>
+        
+            <div class="bio">
+                <p> 
+                    Usually found glued to a computer screen
+                    mainly playing video games. However when
+                    I'm not playing games usually working on
+                    voice acting, writing, or researching
+                    random bit of history.
+                </p>
+                <p> 
+                    I've had a love for computers since I was
+                    first able to get one and have wanted to
+                    put the skills I've developed into some
+                    form of game development.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ExampleOne">
+        <div class="workbox1">
+            <div class="workex1">
+            <img id="galactic" src="images/galactic.png" style="height: 300px; width:300px" onclick="galacticClick()">   
+            </div>
+            
+            <div class="explanation1">
+            <p> 
+                A simple blackjack game that I helped make
+                with two other classmates in my computer
+                science class. Allows the player to play
+                a few rounds of Blackjack with an
+                extraterrestrial visitor.
+            </p>
+            <p> 
+                If you would like to see
+                the code itself you can go to the Github page by
+                clicking the image to the left.</p>   
+            </div>
+        </div>
+    </section>
+
+    <section id="ExampleTwo">
+        <div class="workbox2">
+            <div class="workex2">
+            <img id="lexer" src="images/lexer.png" style="height: 300px; width:300px" onclick="lexerClick()">    
+            </div>
+            
+            <div class="explanation2">
+            <p> 
+                A hand-made lexer that took me a long time to
+                fully figure out, was a perfect exercise in why
+                refactoring is very important!
+            </p>
+            <p> 
+                If you would like to see
+                the code itself you can go to the Github page by
+                clicking the image to the left.
+            </p>  
+            </div>
+        </div>
+    </section>
+
+    <section id="ExampleThree">
+        <div class="workbox3">
+            <div class="workex3">
+            <img id="junk" src="images/junk.png" style="height: 300px; width:300px" onclick="junkClick()"> 
+            </div>
+            
+            <div class="explanation3">
+            <p>
+                So this is a little more simple it is here to
+                demonstrate that I do know more that C, this
+                is a junk shell command that puts a file into
+                a junk folder and replaces an old one if it finds
+                one in there.
+            </p>
+            <p> 
+                If you would like to see
+                the code itself you can go to the Github page by
+                clicking the image to the left.
+            </p>  
+            </div>
+        </div>
+    </section>
+
+
+</body>
+<script src="./JS/script.js"></script>

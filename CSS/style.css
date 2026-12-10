@@ -1,0 +1,167 @@
+/*style.css*/
+body {
+    scroll-behavior: smooth;
+    margin-left: 100px;
+    padding: 30px;
+    background-color: rgb(73, 117, 78);
+}
+h4 {
+    text-align: center;
+    margin: 0;
+}
+
+nav {
+        background-color: rgb(118, 141, 218);
+        border: 1px solid rgb(0, 0, 0);
+        color: white;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 120px;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+.get-to-know{
+    display: flex;
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding : 5px;
+    flex-direction: row;
+    background-color: rgb(79, 125, 110);
+    font-size: larger;
+}
+
+@media (max-width: 768px) {
+  .get-to-know {
+    flex-direction: column;
+  }
+}
+
+.picture-contact{
+    margin: 20px;
+    padding : 5px;
+    flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .picture-contact {
+    flex-direction: column;
+  }
+}
+
+.picture{
+    display: inline-flex;
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding : 5px;
+    flex-direction: column;
+    background-color: rgb(116, 177, 123);
+}
+
+.contact-me{
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding : 5px;
+    flex-direction: column;
+    background-color: rgb(116, 177, 123);
+}
+
+.bio{
+    border: 1px solid rgb(0, 0, 0);
+    margin: auto;
+    padding : 5px;
+    flex-direction: column;
+    background-color: rgb(116, 177, 123);
+    max-width: 200;
+}
+
+.workbox1{
+    display: flex;
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding : 5px;
+    flex-direction: row;
+    background-color: rgb(79, 125, 110);
+}
+
+.workex1{
+    display: inline-flex;
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding : 5px;
+    background-color: rgb(116, 177, 123);
+} 
+
+.explanation1{
+    border: 1px solid rgb(0, 0, 0);
+    margin: auto;
+    padding : 5px;
+    background-color: rgb(116, 177, 123);
+    font-size: larger;
+}
+
+.workbox2{
+    display: flex;
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding : 5px;
+    flex-direction: row;
+    background-color: rgb(79, 125, 110);
+}
+
+.workex2{
+    display: inline-flex;
+    border: 1px solid rgb(0, 0, 0);
+    margin: auto;
+    padding : 5px;
+    background-color: rgb(116, 177, 123);
+}
+
+.explanation2{
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding : 5px;
+    background-color: rgb(116, 177, 123);
+    font-size: larger;
+}
+
+.workbox3{
+    display: flex;
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding : 5px;
+    flex-direction: row;
+    background-color: rgb(79, 125, 110);
+}
+
+.workex3{
+    display: inline-flex;
+    border: 1px solid rgb(0, 0, 0);
+    margin: auto;
+    padding : 5px;
+    background-color: rgb(116, 177, 123);
+}
+
+.explanation3{
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding : 5px;
+    background-color: rgb(116, 177, 123);
+    font-size: larger;
+}
+
+@media (max-width: 768px) {
+  .workbox3 {
+    flex-direction: column;
+  }
+
+  .workbox2 {
+    flex-direction: column;
+  }
+
+  .workbox1 {
+    flex-direction: column;
+  }
+}
